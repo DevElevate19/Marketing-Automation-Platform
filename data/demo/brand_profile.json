@@ -1,0 +1,38 @@
+{
+  "id": "brand_chai_01",
+  "business_name": "Kesar & Leaf Chai Co.",
+  "description": "Small-batch spiced loose-leaf chai and instant premix brand based in Pune, roasting whole spices weekly for home brewers and offices.",
+  "audience": "Young professionals and college students aged 20-35 in Indian metro cities looking for cafe-style chai at home without artificial syrups.",
+  "products_services": [
+    {
+      "name": "Classic Masala Chai Tin (250g)",
+      "price_inr": 349,
+      "notes": "Assam CTC with green cardamom, ginger, clove, and cinnamon."
+    },
+    {
+      "name": "Kesar Elaichi Premix Box (20 sachets)",
+      "price_inr": 299,
+      "notes": "Just add hot water; lightly sweetened."
+    },
+    {
+      "name": "Adrak Kadak Refill Pack (500g)",
+      "price_inr": 599,
+      "notes": "Extra-strong Assam blend with dried ginger."
+    },
+    {
+      "name": "Monsoon Tasting Trio",
+      "price_inr": 799,
+      "notes": "Includes 100g packs of Masala, Elaichi, and Rose Chai."
+    }
+  ],
+  "tone": "Warm, witty, concise, grounded in everyday chai moments. No hype words or exaggerated claims.",
+  "language": "en",
+  "prohibited_claims": [
+    "cures headaches or cold",
+    "guaranteed weight loss",
+    "100% certified organic",
+    "lowest price in India",
+    "doctor recommended"
+  ],
+  "connected_platform": "facebook_page"
+}

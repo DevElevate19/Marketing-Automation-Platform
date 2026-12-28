@@ -1,0 +1,137 @@
+[
+  {
+    "post_id": "demo_post_1",
+    "format": "photo",
+    "theme": "product_spotlight",
+    "metric_name": "post_media_view",
+    "metric_value": 1840,
+    "captured_at": "2026-12-20T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_1",
+    "format": "photo",
+    "theme": "product_spotlight",
+    "metric_name": "post_total_media_view_unique",
+    "metric_value": 1320,
+    "captured_at": "2026-12-20T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_1",
+    "format": "photo",
+    "theme": "product_spotlight",
+    "metric_name": "post_engagements",
+    "metric_value": 146,
+    "captured_at": "2026-12-20T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_2",
+    "format": "text",
+    "theme": "faq_education",
+    "metric_name": "post_media_view",
+    "metric_value": 720,
+    "captured_at": "2026-12-21T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_2",
+    "format": "text",
+    "theme": "faq_education",
+    "metric_name": "post_total_media_view_unique",
+    "metric_value": 540,
+    "captured_at": "2026-12-21T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_2",
+    "format": "text",
+    "theme": "faq_education",
+    "metric_name": "post_engagements",
+    "metric_value": 34,
+    "captured_at": "2026-12-21T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_3",
+    "format": "reel",
+    "theme": "behind_the_scenes",
+    "metric_name": "post_media_view",
+    "metric_value": 4250,
+    "captured_at": "2026-12-22T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_3",
+    "format": "reel",
+    "theme": "behind_the_scenes",
+    "metric_name": "post_total_media_view_unique",
+    "metric_value": 3180,
+    "captured_at": "2026-12-22T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_3",
+    "format": "reel",
+    "theme": "behind_the_scenes",
+    "metric_name": "post_engagements",
+    "metric_value": 388,
+    "captured_at": "2026-12-22T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_4",
+    "format": "photo",
+    "theme": "offer_promo",
+    "metric_name": "post_media_view",
+    "metric_value": 1190,
+    "captured_at": "2026-12-23T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_4",
+    "format": "photo",
+    "theme": "offer_promo",
+    "metric_name": "post_total_media_view_unique",
+    "metric_value": 890,
+    "captured_at": "2026-12-23T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_4",
+    "format": "photo",
+    "theme": "offer_promo",
+    "metric_name": "post_engagements",
+    "metric_value": 52,
+    "captured_at": "2026-12-23T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_5",
+    "format": "text",
+    "theme": "community_poll",
+    "metric_name": "post_media_view",
+    "metric_value": 980,
+    "captured_at": "2026-12-24T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_5",
+    "format": "text",
+    "theme": "community_poll",
+    "metric_name": "post_total_media_view_unique",
+    "metric_value": 740,
+    "captured_at": "2026-12-24T18:00:00Z",
+    "data_source": "synthetic_demo"
+  },
+  {
+    "post_id": "demo_post_5",
+    "format": "text",
+    "theme": "community_poll",
+    "metric_name": "post_engagements",
+    "metric_value": 96,
+    "captured_at": "2026-12-24T18:00:00Z",
+    "data_source": "synthetic_demo"
+  }
+]

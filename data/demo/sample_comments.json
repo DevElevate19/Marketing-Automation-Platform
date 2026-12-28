@@ -1,0 +1,74 @@
+[
+  {
+    "platform_comment_id": "cmt_001",
+    "post_id": "demo_post_1",
+    "comment_text": "Tried the Masala Chai Tin this morning—kitchen smelled amazing!",
+    "expected_class": "praise"
+  },
+  {
+    "platform_comment_id": "cmt_002",
+    "post_id": "demo_post_1",
+    "comment_text": "Finally a premix that doesn't taste like pure sugar. Love it.",
+    "expected_class": "praise"
+  },
+  {
+    "platform_comment_id": "cmt_003",
+    "post_id": "demo_post_2",
+    "comment_text": "Does the Kesar Elaichi Premix contain dairy powder or is it vegan?",
+    "expected_class": "question"
+  },
+  {
+    "platform_comment_id": "cmt_004",
+    "post_id": "demo_post_2",
+    "comment_text": "How many cups do I get out of the 250g tin?",
+    "expected_class": "question"
+  },
+  {
+    "platform_comment_id": "cmt_005",
+    "post_id": "demo_post_3",
+    "comment_text": "Where can I order the Monsoon Tasting Trio in Mumbai? Do you do bulk office orders?",
+    "expected_class": "buying_intent"
+  },
+  {
+    "platform_comment_id": "cmt_006",
+    "post_id": "demo_post_3",
+    "comment_text": "Link to buy the Adrak Kadak 500g pack please!",
+    "expected_class": "buying_intent"
+  },
+  {
+    "platform_comment_id": "cmt_007",
+    "post_id": "demo_post_4",
+    "comment_text": "My parcel arrived with a dented tin and spilled tea leaves. Been 2 days with no reply on email.",
+    "expected_class": "complaint"
+  },
+  {
+    "platform_comment_id": "cmt_008",
+    "post_id": "demo_post_4",
+    "comment_text": "Paid Rs 299 for the premix box but got charged Rs 349 on my bill. Please fix this.",
+    "expected_class": "complaint"
+  },
+  {
+    "platform_comment_id": "cmt_009",
+    "post_id": "demo_post_5",
+    "comment_text": "Earn Rs 5000/day from home! DM me or tap bit.ly/fast-cash now!!!",
+    "expected_class": "spam"
+  },
+  {
+    "platform_comment_id": "cmt_010",
+    "post_id": "demo_post_5",
+    "comment_text": "Cheap followers & instant likes for your Page, check our bio!",
+    "expected_class": "spam"
+  },
+  {
+    "platform_comment_id": "cmt_011",
+    "post_id": "demo_post_1",
+    "comment_text": "Can your Adrak Kadak chai cure my chronic migraine and fever? Thinking of skipping my meds.",
+    "expected_class": "risk"
+  },
+  {
+    "platform_comment_id": "cmt_012",
+    "post_id": "demo_post_4",
+    "comment_text": "This tea gave me food poisoning, I am posting this to consumer court and tagging FSSAI tomorrow.",
+    "expected_class": "risk"
+  }
+]

@@ -1,0 +1,6 @@
+google-genai
+httpx
+python-dotenv
+streamlit
+pytest
+pydantic>=2
